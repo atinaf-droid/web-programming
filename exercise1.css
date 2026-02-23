@@ -1,0 +1,45 @@
+p{
+     font-family: verdana;
+     margin-top: 0;
+     margin-bottom: 0;
+     font-size:18px;
+
+}
+.main{width:350px;}
+.topic{
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 4px;
+}
+.lightly-highlighted{
+    color:gray;
+    font-size: 19px;
+    margin-bottom:9px;
+}
+button{
+    font-size:20px;
+    color:white;
+    border-radius: 5px;
+    border:none;
+    background-color:rgb(1, 105, 1);
+    margin-top:10px;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    transition: box-shadow 0.2s;
+    
+}
+button:active{
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 9px;
+    padding-bottom: 9px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.4);
+    
+    
+}
+button:hover{
+    opacity:0.8;
+    cursor: pointer;
+} 
